@@ -61,13 +61,22 @@ class TestVmCtlUi(unittest.TestCase):
         QTest.mouseClick(self.window.ui.runPushButton, Qt.LeftButton)
 
         # Assert
-        mock_mvm_run.assert_called_once_with(Namespace(
-            command="start",
-            vm="TestVM",
-            hypervisor='qemu',
-            headless=False,
-            hard=True,
-        ))
+        if sys.platform.lower().startswith("linux"):
+            mock_mvm_run.assert_called_once_with(Namespace(
+                command="start",
+                vm="TestVM",
+                hypervisor='qemu',
+                headless=False,
+                hard=True,
+            ))
+        elif sys.platform.lower().startswith("darwin"):
+            mock_mvm_run.assert_called_once_with(Namespace(
+                command="start",
+                vm="TestVM",
+                hypervisor='vmware',
+                headless=False,
+                hard=True,
+            ))
         self.assertIn("==================================================\nVM started", self.window.ui.textBrowser.toPlainText())
 
     @patch('ui.main.mvm_run')

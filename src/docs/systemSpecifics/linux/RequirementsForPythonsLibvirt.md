@@ -8,11 +8,11 @@ To install the **libvirt-python** package via pip, you must first install system
 
 *   **Debian/Ubuntu**: Install `libvirt-dev`, `pkg-config`, `python3-dev` (or `python-dev` for Python 2), `build-essential`, and `autoconf`.
     ```bash
-    sudo apt-get install libvirt-dev pkg-config python3-dev build-essential autoconf
+    sudo apt-get install python3-libvirt libvirt-dev pkg-config python3-dev build-essential autoconf
     ```
 *   **Fedora/RHEL/CentOS**: Install `libvirt-devel`, `pkgconfig`, and `python3-devel`.
     ```bash
-    sudo dnf install libvirt-devel pkgconfig python3-devel
+    sudo dnf install python3-libvirt libvirt-devel pkgconfig python3-devel
     ```
 *   **Arch Linux**: The `libvirt` package includes the necessary bindings, or you can install `libvirt-python` directly from the official repositories.
 
