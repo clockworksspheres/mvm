@@ -64,7 +64,7 @@ class TestVmCtlUi(unittest.TestCase):
         mock_mvm_run.assert_called_once_with(Namespace(
             command="start",
             vm="TestVM",
-            hypervisor='vmware',
+            hypervisor='qemu',
             headless=False,
             hard=True,
         ))
