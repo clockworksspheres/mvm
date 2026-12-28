@@ -10,13 +10,8 @@ if [ ! -d "$directory" ]  || [ ! -f "$actfile" ] ; then
    source $actfile
 
    pip install --upgrade pip
-   pip install astroid
-   pip install PyInstaller
-   pip install pyside6
-   pip install psutil
-   pip install packaging
-   pip install pylint
-   pip install pytest
+   pip install -r requirements.txt
+
 else
    source $actfile
 fi
