@@ -13,18 +13,16 @@ Script can be used to automate local developer VM's for
 CI/CD piplines with Jenkins or other ci/cd processes, 
 pipelines, etc.
 
-Related [jenkins process automation repo](https://github.com/clockworksspheres/jenkinsTools
+Related: 
+- [jenkins process automation repo](https://github.com/clockworksspheres/jenkinsTools)
+- [MCP server for this project](https://github.com/clockworksspheres/vmctl-mcp)
 
-For managing local VM's to assist CI/CD processes 
-- can manage UTM, VMware Fusion and VirtualBox VM's
-on macOS as well as HyperV, VMware Workstation and
+For managing local VM's to assist CI/CD processes - can manage UTM, VMware Fusion and VirtualBox VM's on macOS as well as HyperV, VMware Workstation and
 Virtualbox VMs on Windows.  
 
 The project doesn't have access to hardware for a Linux host.
 
-The mvm's vmctl tool is meant for developers, scientists, engineers
-and others to automate local CI/CT processes, that may
-feed into enterprise CI/CD process as well.
+The mvm's vmctl tool is meant for developers, scientists, engineers and others to automate local CI/CT processes, that may dfeed into enterprise CI/CD process as well.
 
 ## Nested virtualization
 
